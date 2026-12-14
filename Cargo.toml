@@ -1,0 +1,9 @@
+[package]
+name = "perms"
+version = "1.0.0"
+edition = "2024"
+description = "See file permisions and ownership info easily."
+license = "MIT"
+
+[dependencies]
+# Zero external dependencies — pure std
