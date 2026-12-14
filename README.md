@@ -31,7 +31,7 @@ Group:       gid 1000
 Size:        8011 bytes
 Modified:    1797286357 (unix timestamp)
 ```
-**this output is from main.rs**
+*this output is from main.rs*
 
 # Updating
 This project will be maintained. Updates will be uncommon, but in the case of an update you can either:
@@ -42,14 +42,14 @@ cargo install --git https://github.com/no-development-group/perms
 ```
 
 > [!TIP]
-> Using `cargo-update` is recommended; it is easier and can update more than just `words`.
+> Using `cargo-update` is recommended; it is easier and can update more than just `perms`.
 
 Alternatively, if you have multiple installs from git repos, you can install `cargo-update`:
 ```sh
 cargo install cargo-update
 ```
 
-To update just `words`
+To update just `perms`
 ```sh
 cargo install-update words
 ```
