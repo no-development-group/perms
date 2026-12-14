@@ -38,7 +38,7 @@ This project will be maintained. Updates will be uncommon, but in the case of an
 
 Reinstall
 ```sh
-cargo install --git https://github.com/no-development-group/words
+cargo install --git https://github.com/no-development-group/perms
 ```
 
 > [!TIP]
