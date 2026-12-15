@@ -49,11 +49,7 @@ Alternatively, if you have multiple installs from git repos, you can install `ca
 cargo install cargo-update
 ```
 
-To update just `words`
-```sh
-cargo install-update words
-```
 To update everything from git repos
 ```sh
-cargo install-update -a
+cargo install-update --all --git
 ```
