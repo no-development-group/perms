@@ -44,7 +44,14 @@ cargo install --git https://github.com/no-development-group/perms
 > [!TIP]
 > Using `cargo-update` is recommended; it is easier and can update more than just `perms`.
 
-Alternatively, if you have multiple installs from git repos, you can install `cargo-update`:
+> [!WARN]
+> ``cargo update`` currently has an issue ([#350](https://github.com/nabijaczleweli/cargo-update/issues/350)), so seeing something like this should be expected until it is fixed:
+> ```
+> Package  Installed                                 Latest                                                       Needs update
+> perms    9a9f639726f8c6e78846791774015d278c5696ec  git error: there is no TLS stream available; class=Ssl (16)  No
+> ```
+
+To update multiple crates from git repos, you can install `cargo-update`:
 ```sh
 cargo install cargo-update
 ```
