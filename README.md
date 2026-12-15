@@ -44,7 +44,7 @@ cargo install --git https://github.com/no-development-group/perms
 > [!TIP]
 > Using `cargo-update` is recommended; it is easier and can update more than just `perms`.
 
-> [!WARN]
+> [!CAUTION]
 > ``cargo update`` currently has an issue ([#350](https://github.com/nabijaczleweli/cargo-update/issues/350)), so seeing something like this should be expected until it is fixed:
 > ```
 > Package  Installed                                 Latest                                                       Needs update
